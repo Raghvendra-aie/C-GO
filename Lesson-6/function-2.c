@@ -4,17 +4,17 @@ void namaste();
 void bonjour();
 
 int main(){
-    printf("Enter F for french & I for india :");
+    printf("Enter i for Indian and f for French :");
     char ch;
-    scanf("%c", &ch );
+    scanf("%c", &ch);
 
-    if (ch == 'I'){
+    if(ch == 'i'){
         namaste();
-    } else {
+    }
+    else{
         bonjour();
     }
-
-    return 0 ;
+    return 0;
 }
 
 void namaste(){
@@ -22,5 +22,5 @@ void namaste(){
 }
 
 void bonjour(){
-    printf("bonjour");
+    printf("Bonjour");
 }
